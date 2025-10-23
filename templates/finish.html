@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>🎉Test Bitti!</title>
+    <style>
+        body { background-color: #dff9fb; font-family: 'Comic Sans MS', cursive; text-align: center; padding: 50px; }
+        .box { background-color: #81ecec; border-radius: 20px; padding: 40px; display: inline-block; width: 400px; }
+        .score { font-size: 28px; margin-bottom: 15px; }
+        .restart a { font-size: 20px; color: white; background-color: #00cec9; padding: 10px 20px; text-decoration: none; border-radius: 10px; }
+        .summary { font-size: 20px; margin: 6px; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>🎉 Tebrikler, {{ result.name }}!</h1>
+        <div class="summary">🧩 Mod: {{ result.mode|capitalize }}</div>
+        <div class="score">⭐ Toplam Puan: {{ result.points }}</div>
+        <div class="summary">✅ Doğru Sayısı: {{ result.correct }} / {{ result.total }}</div>
+        <div class="summary">📈 Başarı Oranı: {{ result.percent }}%</div>
+        <div class="summary">⏱ Ortalama Süre: {{ result.avg_time }} sn/soru</div>
+        <div class="summary">{{ result.extra_summary }}</div>
+        <div class="restart"><a href="/">Yeniden Başla 🔁</a></div>
+    </div>
+</body>
+</html>

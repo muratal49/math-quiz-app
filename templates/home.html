@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>🧠 Eğlenceli Matematik Testi</title>
+    <style>
+        body {
+            background-color: #dfe6e9;
+            font-family: 'Comic Sans MS', cursive;
+            text-align: center;
+            padding: 50px;
+        }
+        .box {
+            background-color: #ffeaa7;
+            padding: 40px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+        input, select {
+            font-size: 20px;
+            padding: 10px;
+            width: 250px;
+            margin-bottom: 15px;
+        }
+        input[type="submit"] {
+            background-color: #00cec9;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>👋 Adınızı Girin ve Mod Seçin</h1>
+        <form method="post">
+            <input type="text" name="username" maxlength="20" placeholder="Adınız (max 20 karakter)" required><br>
+
+            <label><b>Zorluk Seviyesi:</b></label><br>
+            <select name="level" required>
+                <option value="easy">🟢 Kolay (1–12)</option>
+                <option value="medium">🟡 Orta (1–20)</option>
+                <option value="hard">🔴 Zor (11–30)</option>
+            </select><br>
+
+            <label><b>Oyun Modu:</b></label><br>
+            <select name="mode" required>
+                <option value="arithmetic">🧮 İşlemler (Toplama, Çıkarma, Çarpma)</option>
+                <option value="equations">🧩 Denklem Çözme</option>
+            </select><br>
+
+            <input type="number" name="time_minutes" placeholder="Toplam Süre (dk)" min="1"><br>
+            <input type="number" name="num_questions" placeholder="Soru Sayısı" min="1"><br>
+
+            <input type="submit" value="Teste Başla 🚀">
+        </form>
+    </div>
+</body>
+</html>
